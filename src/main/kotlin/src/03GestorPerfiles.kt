@@ -29,7 +29,7 @@ fun main()
     */
 }
 
-fun mostrarPerfil(nombre : String, biografia : String?)
+private fun mostrarPerfil(nombre : String, biografia : String?)
 {
     var bio = biografia
 
