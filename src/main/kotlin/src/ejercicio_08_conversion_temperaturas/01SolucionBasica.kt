@@ -1,4 +1,4 @@
-/*
+package ejercicio_08_conversion_temperaturas/*
     Hágase una aplicación que permita realizar conversiones de temperaturas entre grados centígrados, farenheit
     y kelvin (los resultados se muestran redondeados a dos decimales).
 
@@ -39,7 +39,7 @@ fun main()
     imprimirResultado(c, f, gradosCentigrados, gradosFarenheit)
 }
 
-fun imprimirResultado(tempUno: String, tempDos: String, gradosUno: Double, gradosDos: Double)
+private fun imprimirResultado(tempUno: String, tempDos: String, gradosUno: Double, gradosDos: Double)
 {
     val gradosUnoRedondeado = redondear(gradosUno)
     val gradosDosRedondeado = redondear(gradosDos)
@@ -47,42 +47,42 @@ fun imprimirResultado(tempUno: String, tempDos: String, gradosUno: Double, grado
     println("$tempUno: $gradosUnoRedondeado, $tempDos: $gradosDosRedondeado")
 }
 
-fun redondear(grados: Double) : String
+private fun redondear(grados: Double) : String
 {
     return "%.2f".format(grados)
 }
 
-fun convertirKelvinEnFarenheit(grados: Double): Double
+private fun convertirKelvinEnFarenheit(grados: Double): Double
 {
     return 9 * (grados - 273.15) / 5 + 32
 }
 
-fun convertirKelvinEnCentigrados(grados: Double): Double
+private fun convertirKelvinEnCentigrados(grados: Double): Double
 {
     return grados - 273.15
 }
 
-fun convertirFarenheitEnKelvin(grados: Double): Double
+private fun convertirFarenheitEnKelvin(grados: Double): Double
 {
     return 5 * (grados - 32) / 9 + 273.15
 }
 
-fun convertirFarenheitEnCentigrados(grados: Double) : Double
+private fun convertirFarenheitEnCentigrados(grados: Double) : Double
 {
     return 5 * (grados - 32) / 9
 }
 
-fun convertirCentigradosEnKelvin(grados: Double): Double
+private fun convertirCentigradosEnKelvin(grados: Double): Double
 {
     return grados + 273.15
 }
 
-fun convertirCentigradosEnFarenheit(grados: Double): Double
+private fun convertirCentigradosEnFarenheit(grados: Double): Double
 {
     return 9 * grados / 5 + 32
 }
 
-fun leerGrados(mensaje: String) : Double
+private fun leerGrados(mensaje: String) : Double
 {
     while(true)
     {
