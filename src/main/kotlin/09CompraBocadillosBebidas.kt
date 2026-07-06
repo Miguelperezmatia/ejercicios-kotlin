@@ -1,4 +1,4 @@
-/*
+package main.kotlin/*
     Hágase una aplicación que permita introducir el número de bebidas y bocadillos comprados (valores entre 0 y 20). Además,
     se podrá introducir el precio de cada bebida (valor entre 0.00 € y 3.00 €) y de cada bocadillo (valor entre 0.00 € y 5.00 €).
 

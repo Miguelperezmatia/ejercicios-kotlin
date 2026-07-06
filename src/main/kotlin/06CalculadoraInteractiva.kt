@@ -1,3 +1,7 @@
+package main.kotlin
+
+import kotlin.text.iterator
+
 /*
     Hágase un programa que permita realizar sumas, restas, productos, divisiones enteras y resto entero de números enteros
     largos positivos o cero con un máximo de 9 dígitos.

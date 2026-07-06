@@ -1,4 +1,4 @@
-/*
+package main.kotlin/*
     Hágase un programa que permita gestionar el inventario de una pequeña tienda. El programa debe permitir registrar productos,
     consultar el stock, modificar cantidades y eliminar artículos.
     Cada producto en el sistema debe almacenar obligatoriamente la siguiente información:
