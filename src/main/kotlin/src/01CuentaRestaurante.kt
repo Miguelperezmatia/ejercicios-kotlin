@@ -33,18 +33,18 @@ fun main()
 
 }
 
-fun imprimirPago(totalPago: Double)
+private fun imprimirPago(totalPago: Double)
 {
     println("Total Pago: $totalPago")
 }
 
-fun calcularPago(totalCuenta: Double, porcentajePropina: Int) : Double
+private fun calcularPago(totalCuenta: Double, porcentajePropina: Int) : Double
 {
     val propina = porcentajePropina / 100.0 * totalCuenta
     return totalCuenta + propina
 }
 
-fun leerPropina() : Int
+private fun leerPropina() : Int
 {
     println("Introduce el porcentaje de propina que quieres pagar: ")
     val propina = readln().toInt()
@@ -55,7 +55,7 @@ fun leerPropina() : Int
     return propina
 }
 
-fun leerTotalCuenta() : Double
+private fun leerTotalCuenta() : Double
 {
     println("Introduce el total de tu cuenta: ")
     val total = readln().toDouble()
