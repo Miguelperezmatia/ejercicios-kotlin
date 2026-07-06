@@ -142,23 +142,23 @@ fun main()
     finalizarEjecucion()
 }
 
-fun crearListaProductos() : MutableList<Producto>
+private fun crearListaProductos() : MutableList<Producto>
 {
     return mutableListOf()
 }
 
-fun finalizarEjecucion()
+private fun finalizarEjecucion()
 {
     println("Programa finalizado")
 }
 
-fun elegirOpcion() : String
+private fun elegirOpcion() : String
 {
     print("Elige una opción: ")
     return readln()
 }
 
-fun ejecutarAccionesInventario(o: String, productos: MutableList<Producto>)
+private fun ejecutarAccionesInventario(o: String, productos: MutableList<Producto>)
 {
     when(o)
     {
@@ -171,7 +171,7 @@ fun ejecutarAccionesInventario(o: String, productos: MutableList<Producto>)
     }
 }
 
-fun eliminarProducto(productos: MutableList<Producto>)
+private fun eliminarProducto(productos: MutableList<Producto>)
 {
     val s = """|*********************************************************
                |* ELIMINAR PRODUCTO *
@@ -194,7 +194,7 @@ fun eliminarProducto(productos: MutableList<Producto>)
     detener()
 }
 
-fun actualizarStockProducto(productos: MutableList<Producto>)
+private fun actualizarStockProducto(productos: MutableList<Producto>)
 {
     val s = """|*********************************************************
                |* ACTUALIZAR STOCK *
@@ -235,12 +235,12 @@ fun actualizarStockProducto(productos: MutableList<Producto>)
     detener()
 }
 
-fun mostrarProducto(p: Producto?)
+private fun mostrarProducto(p: Producto?)
 {
     println("PRODUCTO ACTUAL: ${p?.nombre} (Stock): ${p?.cantidad}")
 }
 
-fun  buscarProducto(productos: MutableList<Producto>, id: Int?) : Producto?
+private fun  buscarProducto(productos: MutableList<Producto>, id: Int?) : Producto?
 {
 
     for(p in productos)
@@ -252,7 +252,7 @@ fun  buscarProducto(productos: MutableList<Producto>, id: Int?) : Producto?
     return null
 }
 
-fun comprobarId(productos: MutableList<Producto>, id: Int?) : Boolean
+private fun comprobarId(productos: MutableList<Producto>, id: Int?) : Boolean
 {
     for(p in productos)
     {
@@ -263,7 +263,7 @@ fun comprobarId(productos: MutableList<Producto>, id: Int?) : Boolean
     return false
 }
 
-fun buscarProducto(productos: MutableList<Producto>)
+private fun buscarProducto(productos: MutableList<Producto>)
 {
     val s = """|*********************************************************
                |* BUSCAR PRODUCTO *
@@ -282,7 +282,7 @@ fun buscarProducto(productos: MutableList<Producto>)
     println("NO SE HA ENCONTRADO NINGUN PRODUCTO CON ESE NOMBRE.")
 }
 
-fun mostrarProductoBuscado(productos: MutableList<Producto>, n: String)
+private fun mostrarProductoBuscado(productos: MutableList<Producto>, n: String)
 {
     println("RESULTADO ENCONTRADO: ")
 
@@ -293,7 +293,7 @@ fun mostrarProductoBuscado(productos: MutableList<Producto>, n: String)
     }
 }
 
-fun comprobarNombre(productos: MutableList<Producto>, n: String) : Boolean
+private fun comprobarNombre(productos: MutableList<Producto>, n: String) : Boolean
 {
     for(p in productos)
     {
@@ -304,7 +304,7 @@ fun comprobarNombre(productos: MutableList<Producto>, n: String) : Boolean
     return false
 }
 
-fun mostrarInventario(productos: MutableList<Producto>)
+private fun mostrarInventario(productos: MutableList<Producto>)
 {
     val s = """|*********************************************************
                |* INVENTARIO COMPLETO *
@@ -317,7 +317,7 @@ fun mostrarInventario(productos: MutableList<Producto>)
     detener()
 }
 
-fun mostrarProductos(productos: MutableList<Producto>) : String
+private fun mostrarProductos(productos: MutableList<Producto>) : String
 {
     if(productos.isEmpty())
         return "NO HAY NINGÚN PRODUCTO\nVALOR TOTAL DEL INVENTARIO: 0"
@@ -335,7 +335,7 @@ fun mostrarProductos(productos: MutableList<Producto>) : String
     return s
 }
 
-fun calcularTotal(productos: MutableList<Producto>) : Double
+private fun calcularTotal(productos: MutableList<Producto>) : Double
 {
     var total = 0.0
 
@@ -345,7 +345,7 @@ fun calcularTotal(productos: MutableList<Producto>) : Double
     return total
 }
 
-fun anadirProducto(productos: MutableList<Producto>)
+private fun anadirProducto(productos: MutableList<Producto>)
 {
     val s = """|*********************************************************
                |* AÑADIR NUEVO PRODUCTO *
@@ -402,37 +402,37 @@ fun anadirProducto(productos: MutableList<Producto>)
     }
 }
 
-fun detener()
+private fun detener()
 {
     print("Pulsa enter para continuar...")
     readln()
 }
 
-fun leerCantidad() : Int?
+private fun leerCantidad() : Int?
 {
     print("INTRODUCE LA CANTIDAD: ")
     return readln().toIntOrNull()
 }
 
-fun leerPrecio() : Double?
+private fun leerPrecio() : Double?
 {
     print("INTRODUCE EL PRECIO: ")
     return readln().toDoubleOrNull()
 }
 
-fun leerNombre(mensaje: String) : String
+private fun leerNombre(mensaje: String) : String
 {
     print(mensaje)
     return readln()
 }
 
-fun leerId(mensaje : String) : Int?
+private fun leerId(mensaje : String) : Int?
 {
     print(mensaje)
     return readln().toIntOrNull()
 }
 
-fun validarId(productos: MutableList<Producto>, id: Int): Boolean
+private fun validarId(productos: MutableList<Producto>, id: Int): Boolean
 {
     for(p in productos)
     {
