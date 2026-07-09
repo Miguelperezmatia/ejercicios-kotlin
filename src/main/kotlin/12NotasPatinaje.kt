@@ -31,12 +31,12 @@ fun main(args: Array<String>)
     mostrarMedia(media)
 }
 
-fun mostrarMedia(media: Double)
+private fun mostrarMedia(media: Double)
 {
     println("Puntuacion: %.3f".format(media))
 }
 
-fun calcularMedia(listaNotas: MutableList<Int>): Double
+private fun calcularMedia(listaNotas: MutableList<Int>): Double
 {
     var total = 0
 
@@ -46,23 +46,23 @@ fun calcularMedia(listaNotas: MutableList<Int>): Double
     return (total.toDouble() / listaNotas.size * 1000).roundToInt() /1000.0
 }
 
-fun eliminarNotas(listaNotas: MutableList<Int>, notaMaxima: Int, notaMinima: Int)
+private fun eliminarNotas(listaNotas: MutableList<Int>, notaMaxima: Int, notaMinima: Int)
 {
     listaNotas.remove(notaMaxima)
     listaNotas.remove(notaMinima)
 }
 
-fun obtenerPeorNota(listaNotas: MutableList<Int>) : Int
+private fun obtenerPeorNota(listaNotas: MutableList<Int>) : Int
 {
     return listaNotas.min()
 }
 
-fun obtenerMejorNota(listaNotas: MutableList<Int>) : Int
+private fun obtenerMejorNota(listaNotas: MutableList<Int>) : Int
 {
     return listaNotas.max()
 }
 
-fun leerNotas(listaNotas: MutableList<Int>)
+private fun leerNotas(listaNotas: MutableList<Int>)
 {
     var con = 1
     while(true)
